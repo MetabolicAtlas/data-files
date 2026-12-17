@@ -233,7 +233,7 @@ This needs a machine with Docker and `docker compose`, with ports 80, 7474 and 7
     build-stack && start-stack
     ma-exec api yarn test 2>&1 | tee ../test-after.log
     ```
-    `build-stack` runs data-generation and imports the result into the Neo4j image, so no separate import is needed. Do not run `import-neo4j-db` on a filled database: its first statement deletes everything in one transaction, which exceeds the 40 s transaction timeout and is rolled back. Do not use `clean-stack` either: it also deletes the Docker volumes, including the GotEnzymes database.
+    `build-stack` runs data-generation and imports the result into the Neo4j image, so no separate import is needed. Do not run `import-neo4j-db` on a filled database: its first statement deletes everything in one transaction, which exceeds the 40 s transaction timeout and is rolled back.
 
     If every API test suite fails before any test runs, with an error from `node-fetch`, the test setup itself is broken, not the data. `node-fetch` 3 is ESM-only and the Jest configuration does not transform it. Run both test runs with a local Jest configuration that transforms `node-fetch`, and do not commit it.
 4. **Compare the logs.** The API tests contain fixed counts and identifiers that are not updated with every model release, so some tests fail before the update too. Only failures that appear in `test-after.log` and not in `test-before.log` matter. Each one is either an expected change (a count, a version or an identifier that changed with the release, see step 6 of part 1) or a problem to investigate. Update the expected values in the MetabolicAtlas tests in a separate pull request.
