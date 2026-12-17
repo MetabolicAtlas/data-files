@@ -136,18 +136,7 @@ python update/update_model.py --model Human-GEM --version 2.0.0 --maps-repo ../H
 
 Use the repository name from `SysBioChalmers` for `--model`; it is also the folder name in `integrated-models`. `--maps-repo` is the checkout of the maps repository after part 0 (its default branch, with the pull request of the release merged). Without `--maps-repo` the script ends with status 2; `--skip-maps` leaves the maps unchanged on purpose. The run takes about a minute; data-generation itself takes about 10 seconds.
 
-On a cluster, run it as a batch job rather than on a login node. A Slurm example:
-
-```bash
-#!/bin/bash
-#SBATCH -n 1 -c 2
-#SBATCH -t 00:30:00
-module load nodejs
-cd /path/to/work/data-generation
-python update/update_model.py --model Human-GEM --version 2.0.0 --maps-repo ../Human-maps
-```
-
-The compute node needs internet access for steps 2 and 6.
+The script needs internet access for steps 2 and 6.
 
 ### 4. If the script stops with status 2: fix the model files
 
