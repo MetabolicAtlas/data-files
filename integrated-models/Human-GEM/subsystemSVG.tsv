@@ -95,18 +95,6 @@ Steroid metabolism	Steroid metabolism	steroid_metabolism.svg
 Sulfur metabolism	Sulfur metabolism	sulfur_metabolism.svg
 Terpenoid backbone biosynthesis	Terpenoid backbone biosynthesis	terpenoid_backbone_biosynthesis.svg
 Thiamine metabolism	Thiamine metabolism	thiamine_metabolism.svg
-Transport reactions	Part 1	transport_endoplasmic_reticulum.svg
-Transport reactions	Part 2	transport_golgi_apparatus.svg
-Transport reactions	Part 3	transport_lysosome.svg
-Transport reactions	Part 4	transport_mitochondria.svg
-Transport reactions	Part 5	transport_nucleus.svg
-Transport reactions	Part 6	transport_peroxisome.svg
-Transport reactions	Part 7	transport_plasma_membrane_1.svg
-Transport reactions	Part 8	transport_plasma_membrane_2.svg
-Transport reactions	Part 9	transport_plasma_membrane_3.svg
-Transport reactions	Part 10	transport_plasma_membrane_4.svg
-Transport reactions	Part 11	transport_plasma_membrane_5.svg
-Transport reactions	Part 12	transport_between_organelles.svg
 Triacylglycerol synthesis	Triacylglycerol synthesis	triacylglycerol_synthesis.svg
 Tricarboxylic acid cycle and glyoxylate/dicarboxylate metabolism	Tricarboxylic acid cycle and glyoxylate/dicarboxylate metabolism	tricarboxylic_acid_cycle_and_glyoxylate_dicarboxylate_metabolism.svg
 Tryptophan metabolism	Tryptophan metabolism	tryptophan_metabolism.svg
@@ -120,3 +108,15 @@ Vitamin B6 metabolism	Vitamin B6 metabolism	vitamin_b6_metabolism.svg
 Vitamin C metabolism	Vitamin C metabolism	vitamin_c_metabolism.svg
 Vitamin D metabolism	Vitamin D metabolism	vitamin_d_metabolism.svg
 Xenobiotics metabolism	Xenobiotics metabolism	xenobiotics_metabolism.svg
+Transport reactions	Part 1	transport_endoplasmic_reticulum.svg
+Transport reactions	Part 2	transport_golgi_apparatus.svg
+Transport reactions	Part 3	transport_lysosome.svg
+Transport reactions	Part 4	transport_mitochondria.svg
+Transport reactions	Part 5	transport_nucleus.svg
+Transport reactions	Part 6	transport_peroxisome.svg
+Transport reactions	Part 7	transport_plasma_membrane_1.svg
+Transport reactions	Part 8	transport_plasma_membrane_2.svg
+Transport reactions	Part 9	transport_plasma_membrane_3.svg
+Transport reactions	Part 10	transport_plasma_membrane_4.svg
+Transport reactions	Part 11	transport_plasma_membrane_5.svg
+Transport reactions	Part 12	transport_between_organelles.svg
